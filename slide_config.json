@@ -1,0 +1,31 @@
+{
+  "project_name": "Media Coverage Report",
+  "base_template_path": "data/templates/master.pptx",
+  "slides": [
+    {
+      "id": 1,
+      "title": "Executive Summary",
+      "strategy": "LAYERED",
+      "data_key": "executive_split",
+      "layout_id": "split_vertical_right_text"
+    },
+    {
+        "id": 2,
+        "title": "Detailed Breakdown",
+        "strategy": "LAYERED",
+        "data_key": "executive_main",
+        "layout_id": "exec_summary_center"
+    },
+    {
+      "id": 3,
+      "title": "Competitor Analysis",
+      "strategy": "NATIVE",
+      "data_key": "competitor_stats",
+      "layout_index": 1,
+      "placeholders": {
+        "title_shape": "Competitor Share of Voice",
+        "body_shape": "Top Competitor: {top_competitor}"
+      }
+    }
+  ]
+}

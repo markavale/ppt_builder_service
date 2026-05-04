@@ -1,0 +1,61 @@
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Virtual envs ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Type/lint caches ---
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- IDE / OS ---
+.DS_Store
+**/.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# --- Claude Code local ---
+.claude/settings.local.json
+
+# --- Generated outputs ---
+output/
+output_*.pptx
+test_output_*.pptx
+test_generated.pptx
+PAL_Report_*.pptx
+*_generated.pptx
+
+# --- Cache (regeneratable) ---
+data/cache/
+
+# --- Generated context (contains client data) ---
+slide_context.json
+
+# --- Client / proprietary data ---
+# Confirm sharing rights before un-ignoring any of these
+data/raw_data.xlsx
+PAL*.xlsx
+PAL*.pptx
+Philippine*.pptx
+*.xlsx
+!data/templates/*.xlsx
